@@ -1,0 +1,26 @@
+# Analyze sales trends in Google Sheets
+
+**Course:** Google AI for Financial Services, Use case 2
+**Tool:** Gemini in Google Sheets (Ask Gemini side panel)
+**Purpose:** Spot month-over-month growth and outliers in sales data
+
+## Prompt 1
+Analyze the monthly data in column [A] ([Month]) and column [D] ([Sales Revenue]).
+Show the month-over-month growth rate trend, flag any significant positive or
+negative outliers, and suggest the best chart type to visualise the growth rate.
+
+## Prompt structure
+- Task: analyse growth trend and outliers
+- Context: which columns hold which data
+- Format: suggest a chart type
+
+## Prompt 2
+- Break down which budget categories are over or under target.
+- Calculate the percentage variance for each expense category.
+- Suggest possible reasons for the larger variances, based on the data.
+
+## Prompt structure 
+## Prompt 3
+## Prompt structure
+## Prompt 4
+## Prompt structure
